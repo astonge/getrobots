@@ -1,0 +1,11 @@
+[project]
+name = "getrobots"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "argparse>=1.4.0",
+    "requests>=2.32.4",
+    "validators>=0.35.0",
+]
